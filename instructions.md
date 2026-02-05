@@ -80,13 +80,3 @@ In this part, we will practice the **forking workflow**, also known as the **ope
 ### Issue a pull request to the original repository
 
 1.  [Make a pull request](https://help.github.com/articles/creating-a-pull-request/) on the other student's original repository from which you forked yours, asking them politely to include your changes in their original repository
-
-### Accept contributions to your repository
-
-1.  Make sure at least one other student has made a pull request with some changes to your own original repository - use Discord to coordinate this
-2.  If the pull request changes you dislike, leave a response indicating why you have not accepted them, asking the other contributor to fix the problems
-3.  Once you are happy with the changes, accept them
-4.  Pull the updated files to the local repository of your project
-5.  Merge any and all branches to the 'master' branch
-6.  Commit any changes, including a meaningful commit message
-7.  Push the result to the remote repository on GitHub
